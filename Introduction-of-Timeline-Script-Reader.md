@@ -1,7 +1,3 @@
-Welcome to the Timeline Script Reader wiki!
-
-歡迎來到時間軸腳本閱讀器維基！
-
 Timeline Script Reader is a script parser tools, by defined markup language to control display component.
 
 時間軸腳本閱讀器是一套腳本解析工具，依據定義的標籤來對映顯示元件的運作。
