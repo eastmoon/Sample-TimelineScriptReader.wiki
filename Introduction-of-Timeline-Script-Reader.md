@@ -10,5 +10,8 @@ The markup language is defined by KAG ( Kirikiri Adventure Game ), and modify so
 
 本標籤定義為KAG ( 吉里吉里冒險遊戲 )，並修改與新增標籤來符合使用需求。
 
-[http://devdoc.kikyou.info/tvp/docs/kag3doc/contents/index.html](krikri office web-site)、[http://devdoc.kikyou.info/tvp/docs/kag3doc/contents/index.html](吉里吉里公式網站)。
+[http://devdoc.kikyou.info/tvp/docs/kag3doc/contents/index.html](krikri office web-site)
+
+[http://devdoc.kikyou.info/tvp/docs/kag3doc/contents/index.html](吉里吉里公式網站)
+
 [http://devdoc.kikyou.info/tvp/docs/kag3doc/contents/index.html](KAG tags web-stie)、[http://devdoc.kikyou.info/tvp/docs/kag3doc/contents/index.html](KAG標籤指令列表)。
